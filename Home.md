@@ -1,10 +1,10 @@
 # Messages
 
 ## Sample
-`{
+{
   "event": "EVENT_NAME",
   "data": { /* event arguments */ }
-}`
+}
 
 ## Match start
 {
